@@ -507,29 +507,31 @@ button.kpi:hover{border-color:var(--ink-3)}
 #dPos{font:500 12px/1 var(--f-data);color:var(--ink-3);padding:0 6px}
 .d-body{overflow-y:auto;padding:24px 28px 40px;flex:1;overscroll-behavior:contain}
 @media (max-width:560px){.d-body{padding:18px 16px 32px}.d-bar .btn span{display:none}}
-.eyebrow{margin:0;font:500 11px/1.3 var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.d-id h2{font:400 clamp(25px,3.6vw,32px)/1.12 var(--f-display);margin:10px 0 8px;letter-spacing:-.005em}
-.d-num{margin:0;font:500 13px/1.4 var(--f-data);color:var(--accent-text)}
-.d-auth{margin:6px 0 0;color:var(--ink-2);font-size:14px;line-height:1.45}
-.d-score{margin-top:22px;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.eyebrow{margin:0;font:500 10.5px/1.25 var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.d-meta-row{display:flex;justify-content:space-between;align-items:center;gap:4px 12px;flex-wrap:wrap}.d-meta-row .eyebrow{margin:0}
+.d-id h2{font:400 clamp(22px,3vw,26px)/1.14 var(--f-display);margin:6px 0 4px;letter-spacing:-.005em}
+.d-num{margin:0;font:600 11.5px/1.3 var(--f-data);color:var(--accent-text);text-align:right}
+.d-auth{margin:3px 0 0;color:var(--ink-2);font-size:13px;line-height:1.38}
+.d-score{margin-top:12px;border:1px solid var(--line);border-radius:4px;overflow:hidden}
 .d-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:560px){.d-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.d-grid>div{padding:14px 16px;border-right:1px solid var(--line);display:grid;gap:8px;align-content:start}
+.d-grid>div{padding:9px 12px;border-right:1px solid var(--line);display:grid;gap:4px;align-content:start}
 .d-grid>div:last-child{border-right:0}
 @media (max-width:560px){.d-grid>div:nth-child(2){border-right:0}.d-grid>div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-.d-grid small{font:500 10.5px/1.2 var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-.d-grid strong{display:flex;align-items:center;gap:8px;font-size:15px}
-.d-grid .rdia{width:30px;height:30px;font-size:11px}
-.d-att{display:flex;gap:14px;align-items:center;padding:14px 16px;background:var(--surface-2);border-top:1px solid var(--line)}
-.d-att .big{display:grid;place-items:center;width:52px;height:52px;flex:none;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);font:600 17px/1 var(--f-data)}
-.d-att h3{margin:0;font-size:15.5px}
-.d-att p{margin:2px 0 0;font-size:12.5px;color:var(--ink-2)}
-.d-att .eq{font:500 11.5px/1.3 var(--f-data);color:var(--ink-3)}
-.stp{margin:22px 0 0;padding:16px 16px 14px;border:1px solid var(--line);border-radius:4px}
-.stp-h{display:flex;justify-content:space-between;gap:8px 12px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}
-.stp-h small{font:500 10.5px/1.2 var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-.stp-h b{font-size:13.5px;color:var(--ink)}
-.stp-meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:0 0 14px}
+.d-grid small{font:500 10px/1.2 var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.d-grid strong{display:flex;align-items:center;gap:6px;font-size:13.5px}
+.d-grid .rdia{width:24px;height:24px;font-size:10px}
+.d-att{display:flex;gap:10px;align-items:center;padding:9px 12px;background:var(--surface-2);border-top:1px solid var(--line)}
+.d-att .big{display:grid;place-items:center;width:36px;height:36px;flex:none;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);font:600 14px/1 var(--f-data)}
+.d-att>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.d-att h3{margin:0;font-size:14px}
+.d-att p{margin:0;font-size:12px;color:var(--ink-2)}
+.d-att .eq{font:500 11px/1.3 var(--f-data);color:var(--ink-3)}
+.stp{margin:12px 0 0;padding:11px 14px 10px;border:1px solid var(--line);border-radius:4px}
+.stp-h{display:flex;justify-content:space-between;gap:6px 10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.stp-h small{font:500 10px/1.2 var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.stp-h b{font-size:13px;color:var(--ink)}
+.stp-meta{display:flex;flex-wrap:wrap;gap:5px 8px;align-items:center;margin:0 0 8px}
 .stp-badge{display:inline-flex;align-items:center;gap:6px;padding:3px 8px;border-radius:3px;font:600 11px/1.2 var(--f-data);background:color-mix(in srgb,var(--accent) 10%,var(--surface));color:var(--accent-text);letter-spacing:.03em}
 .stp-badge.muted{background:var(--surface-2);color:var(--ink-2)}
 .stp-badge.warn{background:color-mix(in srgb,var(--edl-tangerine) 16%,var(--surface));color:#8A3400}
@@ -615,6 +617,7 @@ button.kpi:hover{border-color:var(--ink-3)}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:60;background:var(--edl-dark-blue);color:#fff;padding:10px 16px;border-radius:4px;font-size:13.5px;font-weight:500;box-shadow:var(--shadow-l)}
 footer.foot{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--ink-3);font:500 11.5px/1.5 var(--f-data)}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}.fnr .b>div{width:var(--w)!important}.kbar i{width:var(--w)}}
+.print-header-banner{display:none}
 @media print{
   @page {
     size: A4 portrait;
@@ -698,90 +701,104 @@ footer.foot{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--ink
     padding: 0 !important;
   }
   
-  /* Encabezado formal de la ficha */
+  /* Encabezado formal de la ficha (compacto en 1 sola línea) */
   .print-header-banner { display: none; }
   body.print-ficha .print-header-banner,
   body.print-report-all .print-header-banner {
     display: flex !important;
     justify-content: space-between;
-    align-items: flex-end;
-    border-bottom: 2.5px solid #04004E;
-    padding-bottom: 10px;
-    margin-bottom: 22px;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid #04004E;
+    padding-bottom: 6px !important;
+    margin-bottom: 10px !important;
+  }
+  :is(body.print-ficha, body.print-report-all) .print-header-banner .p-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
   }
   :is(body.print-ficha, body.print-report-all) .print-header-banner .p-left b {
     display: block;
-    font: 700 13pt/1.2 var(--f-ui);
+    font: 600 10.5pt/1.15 var(--f-ui);
     color: #04004E;
-    letter-spacing: .02em;
+    letter-spacing: .01em;
+    white-space: nowrap;
   }
   :is(body.print-ficha, body.print-report-all) .print-header-banner .p-left span {
-    font: 500 9pt/1.3 var(--f-data);
+    display: block;
+    font: 500 7.5pt/1.2 var(--f-data);
     text-transform: uppercase;
-    letter-spacing: .08em;
+    letter-spacing: .06em;
     color: #555;
+    margin-top: 1px;
   }
   :is(body.print-ficha, body.print-report-all) .print-header-banner .p-right {
     text-align: right;
-    font: 500 9pt/1.4 var(--f-data);
-    color: #444;
-  }
-  :is(body.print-ficha, body.print-report-all) .print-header-banner .p-right b {
-    color: #04004E;
+    font: 500 7.5pt/1.25 var(--f-data);
+    color: #555;
+    white-space: nowrap;
+    flex: none;
   }
   :is(body.print-ficha, body.print-report-all) .print-header-banner.has-logos {
     background: #04004E !important;
     color: #fff !important;
-    border-bottom: 3px solid #041CFF !important;
+    border-bottom: 2.5px solid #041CFF !important;
     border-radius: 4px;
-    padding: 11px 16px !important;
+    padding: 7px 12px !important;
     align-items: center;
   }
   :is(body.print-ficha, body.print-report-all) .print-header-banner.has-logos .p-left {
-    display: flex;
-    align-items: center;
-    gap: 14px;
+    gap: 10px;
   }
   :is(body.print-ficha, body.print-report-all) .print-header-banner.has-logos .p-left b {
     color: #fff !important;
-    font-size: 11.5pt !important;
+    font-size: 9.8pt !important;
   }
   :is(body.print-ficha, body.print-report-all) .print-header-banner.has-logos .p-left span {
-    color: rgba(255,255,255,.8) !important;
-    font-size: 8.5pt !important;
+    display: none !important;
   }
-  :is(body.print-ficha, body.print-report-all) .print-header-banner.has-logos .p-right,
-  :is(body.print-ficha, body.print-report-all) .print-header-banner.has-logos .p-right b {
-    color: #fff !important;
+  :is(body.print-ficha, body.print-report-all) .print-header-banner.has-logos .p-right {
+    color: rgba(255,255,255,.78) !important;
+    font-size: 7.5pt !important;
   }
-  .p-logos { display: inline-flex; align-items: center; gap: 10px; flex: none; padding-right: 12px; border-right: 1px solid rgba(255,255,255,.28); }
+  .p-logos { display: inline-flex; align-items: center; gap: 8px; flex: none; padding-right: 10px; border-right: 1px solid rgba(255,255,255,.28); }
   .p-logos img { display: block; width: auto; object-fit: contain; }
-  .p-logo-ed { height: 22px; }
-  .p-logo-cl { height: 26px; }
-  .p-sep { width: 1px; height: 20px; background: rgba(255,255,255,.35); }
+  .p-logo-ed { height: 18px; }
+  .p-logo-cl { height: 22px; }
+  .p-sep { width: 1px; height: 16px; background: rgba(255,255,255,.35); }
   
-  /* Título y metadatos del proyecto */
+  /* Título y metadatos del proyecto (compacto en PDF) */
+  :is(body.print-ficha, body.print-report-all) .d-meta-row {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 4px 12px !important;
+    margin-bottom: 2px !important;
+  }
   :is(body.print-ficha, body.print-report-all) .d-id h2 {
-    font: 400 20pt/1.2 var(--f-display) !important;
+    font: 400 15.5pt/1.15 var(--f-display) !important;
     color: #04004E !important;
-    margin: 8px 0 6px !important;
+    margin: 3px 0 2px !important;
   }
   :is(body.print-ficha, body.print-report-all) .d-num {
-    font: 600 11pt/1.3 var(--f-data) !important;
+    font: 600 8.5pt/1.2 var(--f-data) !important;
     color: #041CFF !important;
-    margin-bottom: 4px !important;
+    margin: 0 !important;
+    text-align: right !important;
   }
   :is(body.print-ficha, body.print-report-all) .d-auth {
-    font-size: 10.5pt !important;
+    font-size: 9pt !important;
     color: #444 !important;
-    margin-top: 4px !important;
+    margin-top: 2px !important;
   }
   
-  /* Cuadrícula de indicadores y KPIs */
+  /* Cuadrícula de indicadores y KPIs (compacta) */
   :is(body.print-ficha, body.print-report-all) .d-score {
     border: 1px solid #CCC !important;
     border-radius: 4px !important;
-    margin-top: 18px !important;
+    margin-top: 9px !important;
     page-break-inside: avoid;
     break-inside: avoid;
     background: #fff !important;
@@ -791,40 +808,53 @@ footer.foot{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--ink
   }
   :is(body.print-ficha, body.print-report-all) .d-grid>div {
     border-color: #E2E2E6 !important;
-    padding: 9px 12px !important;
+    padding: 6px 9px !important;
+    gap: 2px !important;
   }
   :is(body.print-ficha, body.print-report-all) .d-grid small {
-    font-size: 8pt !important;
+    font-size: 7.5pt !important;
     color: #555 !important;
   }
   :is(body.print-ficha, body.print-report-all) .d-grid strong {
-    font-size: 10.5pt !important;
+    font-size: 9.5pt !important;
     color: #111 !important;
+  }
+  :is(body.print-ficha, body.print-report-all) .d-grid .rdia {
+    width: 20px !important;
+    height: 20px !important;
+    font-size: 8.5pt !important;
   }
   :is(body.print-ficha, body.print-report-all) .d-att {
     border-top: 1px solid #E2E2E6 !important;
     background: #F0F2FF !important;
-    padding: 10px 14px !important;
+    padding: 6px 10px !important;
+    gap: 9px !important;
+  }
+  :is(body.print-ficha, body.print-report-all) .d-att .big {
+    width: 28px !important;
+    height: 28px !important;
+    font-size: 11pt !important;
   }
   :is(body.print-ficha, body.print-report-all) .d-att h3 {
     color: #04004E !important;
-    font-size: 11pt !important;
+    font-size: 9.5pt !important;
   }
   :is(body.print-ficha, body.print-report-all) .d-att p {
     color: #333 !important;
-    font-size: 10pt !important;
+    font-size: 8.8pt !important;
+    margin: 0 !important;
   }
   :is(body.print-ficha, body.print-report-all) .d-att .eq {
     color: #555 !important;
-    font-size: 8.5pt !important;
+    font-size: 8pt !important;
   }
   
-  /* Barra de trámite */
+  /* Barra de trámite (compacta) */
   :is(body.print-ficha, body.print-report-all) .stp {
     border: 1px solid #E2E2E6 !important;
     border-radius: 4px !important;
-    margin-top: 16px !important;
-    padding: 12px 14px !important;
+    margin-top: 9px !important;
+    padding: 8px 11px !important;
     page-break-inside: avoid;
     break-inside: avoid;
     background: #FAFAFC !important;
@@ -1104,9 +1134,7 @@ window.iniciarApp=function(){
 'use strict';
 const D=window.REG, M=D.meta, I=D.items, CTRY=D.countries;
 const CODES=Object.keys(CTRY);
-{const MK=D.marca||{};
- if(MK.logo&&/^data:image\//.test(MK.logo)){const im=document.getElementById('clientLogo');im.src=MK.logo;im.alt=MK.cliente||M.client||'';
-   document.getElementById('clientBadge').hidden=false;document.getElementById('brandSep').hidden=false;}}
+{const MK=D.marca||{};const im=document.getElementById('clientLogo');im.src='data:image/png;base64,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';im.alt=MK.cliente||M.client||'Sura';document.getElementById('clientBadge').hidden=false;document.getElementById('brandSep').hidden=false;}
 
 /* ---------- catálogos ---------- */
 const POWER={legislativo:'Legislativo',ejecutivo:'Ejecutivo',territorial:'Territorial'};
@@ -1129,7 +1157,7 @@ const PHASE_ORDER=[0,1,2,3,4,5,-1];
 const CHANGE={nuevo:{l:'Nuevo',d:'Entró al seguimiento en este periodo'},avanzo:{l:'Avanzó',d:'Cambió de fase en este periodo'},actualizado:{l:'Actualizado',d:'Tuvo movimientos sin cambiar de fase'}};
 const DEFAULT_THEMES={agua:'Agua',fiscal:'Tributario y fiscal',clima:'Clima y ambiente',residuos:'Residuos y empaques',laboral:'Laboral',territorio:'Tierras y territorio',energia:'Energía',comercio:'Comercio exterior',sismo:'Sismo y reconstrucción',nino:'El Niño e incendios'};
 const THEMES=(M.sectorThemeCatalog&&Object.keys(M.sectorThemeCatalog).length)?M.sectorThemeCatalog:DEFAULT_THEMES;
-const ATT=[{k:'a3',min:10,l:'Atención prioritaria',a:'Gestión activa y seguimiento semanal'},{k:'a2',min:6,l:'Seguimiento activo',a:'Monitoreo cercano de cada movimiento'},{k:'a1',min:1,l:'Monitoreo',a:'Seguimiento periódico'},{k:'a0',min:0,l:'Sin seguimiento',a:'Archivada; vigilar reintroducción'}];
+const ATT=[{k:'a3',min:10,l:'Atención prioritaria',a:'Atención directa y revisión a profundidad',d:'Requiere atención directa, análisis técnico y una revisión a profundidad ante posibles cambios críticos.'},{k:'a2',min:6,l:'Seguimiento activo',a:'Monitoreo cercano de cada movimiento',d:'Amerita monitoreo cercano de ponencias, debates y decisiones que puedan escalar su impacto.'},{k:'a1',min:1,l:'Monitoreo',a:'Seguimiento periódico',d:'Seguimiento periódico de novedades sin necesidad de intervención inmediata.'},{k:'a0',min:0,l:'Sin seguimiento',a:'Archivada; vigilar reintroducción',d:'Medida archivada o retirada; se conserva como referencia para vigilar eventuales reintroducciones.'}];
 const ATTK=Object.fromEntries(ATT.map(a=>[a.k,a]));
 const MONTHS=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 const MSHORT=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
@@ -1214,7 +1242,7 @@ const nv=x=>x.change?`<span class="nv ${x.change}" title="${esc(CHANGE[x.change]
    Nunca se infieren aprobaciones, fechas ni cambios de procedimiento a partir de los textos de análisis. */
 const CHAMBER_LBL={camara:'Cámara',senado:'Senado',diputados:'Diputados'};
 const CHAMBER_NEXT={camara:'Senado',senado:'Cámara',diputados:'Senado'};
-const PROC_LBL={'proyecto-ley':'Proyecto de ley','acto-legislativo':'Acto legislativo','legislativo-co':'Trámite legislativo · Colombia','legislativo-cr':'Trámite legislativo · Costa Rica','legislativo-rd':'Trámite legislativo · República Dominicana',ejecutivo:'Medida ejecutiva',territorial:'Medida territorial'};
+const PROC_LBL={'proyecto-ley':'Proyecto de ley','acto-legislativo':'Acto legislativo','legislativo-co':'Trámite legislativo | Colombia','legislativo-cr':'Trámite legislativo | Costa Rica','legislativo-rd':'Trámite legislativo | República Dominicana',ejecutivo:'Medida ejecutiva',territorial:'Medida territorial'};
 const MODE_LBL={ordinario:'trámite ordinario',conjuntas:'comisiones conjuntas'};
 const LEGIS_PROCS=['proyecto-ley','acto-legislativo','legislativo-co','legislativo-cr','legislativo-rd'];
 const isDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s);
@@ -1362,7 +1390,7 @@ function progressModel(x){
   /* Legislativo (CO, CR, RD) */
   if(LEGIS_PROCS.includes(proc)){
     if(d==null){
-      return {mode:'text',badges:[{t:PROC_LBL[proc]+(x.debateMode==='conjuntas'?' · comisiones conjuntas':''),cls:'muted'},...inc],text:x.status||PHASE[x.phase].l,mini:{txt:shortT(x.status||PHASE[x.phase].s,26),textOnly:true}};
+      return {mode:'text',badges:[{t:PROC_LBL[proc]+(x.debateMode==='conjuntas'?' | comisiones conjuntas':''),cls:'muted'},...inc],text:x.status||PHASE[x.phase].l,mini:{txt:shortT(x.status||PHASE[x.phase].s,26),textOnly:true}};
     }
     const tot=totalDebates(x,proc), conj=x.debateMode==='conjuntas', report=x.committeeReport===true;
     const start={k:'start',l:proc==='legislativo-cr'?'Pres.':proc==='legislativo-rd'?'Dep.':'Rad.',done:true,grp:''};
@@ -1379,17 +1407,17 @@ function progressModel(x){
     const B=[];
     if(main&&main.done){
       const what=proc==='acto-legislativo'?'Acto legislativo promulgado':proc==='legislativo-rd'?'Ley promulgada':'Ley sancionada';
-      B.push({t:`${what}${pub&&pub.done?(proc==='acto-legislativo'?' y publicado':' y publicada'):''} · ${debCount(Math.min(d,tot),tot,proc)}`,cls:''});
+      B.push({t:`${what}${pub&&pub.done?(proc==='acto-legislativo'?' y publicado':' y publicada'):''} | ${debCount(Math.min(d,tot),tot,proc)}`,cls:''});
     } else if(conj&&!allDeb&&d%4===2){
       B.push({t:'Comisiones conjuntas aprobadas; plenarias pendientes',cls:''});
       B.push({t:debCount(d,tot,proc),cls:'muted'});
     } else {
       let t=debCount(Math.min(d,tot),tot,proc);
-      if(proc==='acto-legislativo') t+=allDeb?' · Debates completos':d<tot/2?' · Primera vuelta':' · Segunda vuelta';
-      else if(allDeb) t+=' · Debates completos';
-      if(proc==='proyecto-ley'&&CHAMBER_LBL[x.originChamber]) t+=' · Origen: '+CHAMBER_LBL[x.originChamber];
-      if(d===0&&report&&proc==='legislativo-cr') t+=' · Dictamen de comisión (no equivale a un debate)';
-      if(d===0&&report&&proc==='legislativo-rd') t+=' · Informe de comisión (no equivale a una discusión)';
+      if(proc==='acto-legislativo') t+=allDeb?' | Debates completos':d<tot/2?' | Primera vuelta':' | Segunda vuelta';
+      else if(allDeb) t+=' | Debates completos';
+      if(proc==='proyecto-ley'&&CHAMBER_LBL[x.originChamber]) t+=' | Origen: '+CHAMBER_LBL[x.originChamber];
+      if(d===0&&report&&proc==='legislativo-cr') t+=' | Dictamen de comisión (no equivale a un debate)';
+      if(d===0&&report&&proc==='legislativo-rd') t+=' | Informe de comisión (no equivale a una discusión)';
       B.push({t,cls:''});
       if(conj) B.push({t:'Comisiones conjuntas',cls:'muted'});
     }
@@ -1401,7 +1429,7 @@ function progressModel(x){
       if(nxt&&nxt.k==='vig') txt='Vigencia pend.';
       if(nxt&&nxt.k==='ctrl') txt='Control pend.';
     } else if(allDeb) txt=nxt?`${nxt.l.replace(/\.$/,'')} pend.`:'Debates compl.';
-    else txt=`${d}/${tot} ${proc==='legislativo-rd'?'disc.':'deb.'}${proc==='acto-legislativo'?(d<tot/2?' · 1.ª v.':' · 2.ª v.'):''}`;
+    else txt=`${d}/${tot} ${proc==='legislativo-rd'?'disc.':'deb.'}${proc==='acto-legislativo'?(d<tot/2?' | 1.ª v.':' | 2.ª v.'):''}`;
     return {mode:'steps',compact:n>7,nodes,groups:groupsOf(nodes),badges:[...B,...inc],from:n>1?liPrev/(n-1):0,to:n>1?li/(n-1):0,mini:{segs:nodes.slice(1).map(segOf),txt}};
   }
   /* Ejecutivo y territorial: proyecto, consulta, expedición y vigencia, solo si aplican. */
@@ -1414,9 +1442,9 @@ function progressModel(x){
     if(cr) nodes.push({k:'ctrl',l:'Control const.',done:cr==='exequible'||cr==='parcial',fail:cr==='inexequible'});
     const n=nodes.length, li=settle(nodes), vig=nodes.find(o=>o.k==='vig');
     let t;
-    if(issued) t=vig?(vig.done?`${pLbl} expedida · vigente desde ${fmtD(x.effectiveDate)}`:`${pLbl} expedida · vigencia desde ${fmtD(x.effectiveDate)}`):`${pLbl} expedida`;
-    else if(hasC) t=x.consultation==='cerrada'?`${pLbl}: consulta cerrada · pendiente de expedición`:`${pLbl} en consulta · pendiente de expedición`;
-    else t=`${pLbl} en preparación · pendiente de expedición`;
+    if(issued) t=vig?(vig.done?`${pLbl} expedida | vigente desde ${fmtD(x.effectiveDate)}`:`${pLbl} expedida | vigencia desde ${fmtD(x.effectiveDate)}`):`${pLbl} expedida`;
+    else if(hasC) t=x.consultation==='cerrada'?`${pLbl}: consulta cerrada | pendiente de expedición`:`${pLbl} en consulta | pendiente de expedición`;
+    else t=`${pLbl} en preparación | pendiente de expedición`;
     const B=[{t,cls:issued&&vig&&!vig.done?'warn':issued?'':'muted'},...inc];
     const txt=issued?(vig?(vig.done?'Vigente':'Vigencia pend.'):'Expedida'):hasC?'Consulta':'Proyecto';
     return {mode:'steps',compact:false,nodes,groups:[],badges:B,from:n>1?li/(n-1):0,to:n>1?li/(n-1):0,mini:{segs:nodes.map(segOf),txt}};
@@ -1469,9 +1497,9 @@ function countUp(el){
   requestAnimationFrame(f);
 }
 function renderMast(){
-  document.title=`${M.title} · ${M.client}`;
+  document.title=`${M.title} | ${M.client}`;
   $('#mTitle').textContent=M.title;
-  $('#mLede').innerHTML=`Actualización legislativa y normativa para <b>${esc(M.client)}</b> en ${CODES.map(c=>esc(CTRY[c].name)).join(', ').replace(/, ([^,]*)$/,' y $1')}. Edición <b>${esc(M.edition)}</b> · corte ${esc(fmtD(M.corte))}.`;
+  $('#mLede').innerHTML=`Actualización legislativa y normativa para <b>${esc(M.client)}</b> en ${CODES.map(c=>esc(CTRY[c].name)).join(', ').replace(/, ([^,]*)$/,' y $1')}. Edición <b>${esc(M.edition)}</b> | corte ${esc(fmtD(M.corte))}.`;
   if(M.actorsMap){
     $('#modsw').innerHTML=`<a href="${esc(M.actorsMap)}">Mapa de actores</a><a aria-current="page">Seguimiento regulatorio</a>`;
     $('#modsw').hidden=false;
@@ -1486,7 +1514,7 @@ function renderMast(){
   const st=[[I.length,'medidas'],[CODES.length,plural(CODES.length,'país','países')],[novN,'con novedades'],[I.filter(x=>x.risk==='alto').length,'riesgo alto'],[I.filter(x=>x.effect==='oportunidad').length,'oportunidades']];
   $('#mastStats').innerHTML=st.map(([n,l])=>`<li><b data-count="${n}">0</b><span>${l}</span></li>`).join('');
   document.querySelectorAll('#mastStats [data-count]').forEach(countUp);
-  $('#foot').textContent=`Edición ${M.edition} · Corte ${fmtD(M.corte)} · ${I.length} medidas.`;
+  $('#foot').textContent=`Edición ${M.edition} | Corte ${fmtD(M.corte)} | ${I.length} medidas.`;
 }
 function renderCats(){
   const n={}; I.forEach(x=>n[x.country]=(n[x.country]||0)+1);
@@ -1524,14 +1552,14 @@ function renderSummary(list){
       <div class="legend" role="group" aria-label="Filtros">${lr}<span class="sp"></span>${le}</div></div>
     <div class="chips" role="group" aria-label="Filtrar por poder">${pw}</div>
     <div class="chips" role="group" aria-label="Filtrar por tema">${th}</div>
-    ${act.length?`<div class="active-filters">Filtros: ${act.join(' · ')} <button type="button" class="linkbtn" id="clearAll">Limpiar filtros</button></div>`:''}`;
+    ${act.length?`<div class="active-filters">Filtros: ${act.join(' | ')} <button type="button" class="linkbtn" id="clearAll">Limpiar filtros</button></div>`:''}`;
 }
 
 /* ---------- tarjetas ---------- */
 function card(x,i){
   return `<article class="card ${x.change?'is-new':''}" tabindex="0" role="button" data-id="${x.id}" style="--i:${i}" aria-label="${esc(x.title)}">
     ${rdia(x)}
-    <div class="c-head"><p class="meta"><span class="cc">${x.country}</span><span>·</span><span>${POWER[x.power]}</span>${x.region?`<span>·</span><span>${esc(x.region)}</span>`:''}</p>${nv(x)}</div>
+    <div class="c-head"><p class="meta"><span class="cc">${x.country}</span><span>|</span><span>${POWER[x.power]}</span>${x.region?`<span>|</span><span>${esc(x.region)}</span>`:''}</p>${nv(x)}</div>
     <h3 class="nm">${esc(x.title)}</h3>
     <p class="numr">${esc(x.number)}</p>
     ${trkMini(x)}
@@ -1542,7 +1570,7 @@ function card(x,i){
 function renderCards(list){
   if(!list.length) return emptyState();
   if(S.tab==='todas'&&S.sort==='file'){
-    const g=[]; list.forEach(x=>{const k=x.cname+' · '+POWER[x.power]; let l=g[g.length-1]; if(!l||l.k!==k){l={k,items:[]};g.push(l)} l.items.push(x)});
+    const g=[]; list.forEach(x=>{const k=x.cname+' | '+POWER[x.power]; let l=g[g.length-1]; if(!l||l.k!==k){l={k,items:[]};g.push(l)} l.items.push(x)});
     let i=0; return g.map(s=>`<section class="group"><div class="gh"><h2>${esc(s.k)}</h2><span>${s.items.length} ${plural(s.items.length,'medida','medidas')}</span></div><div class="grid">${s.items.map(x=>card(x,i++)).join('')}</div></section>`).join('');
   }
   return `<div class="grid">${list.map(card).join('')}</div>`;
@@ -1586,7 +1614,7 @@ function pipelineSpec(active){
   }
   if(onlyAL){
     return {
-      mode:'Actos legislativos · Colombia (8 debates en 2 vueltas)',
+      mode:'Actos legislativos | Colombia (8 debates en 2 vueltas)',
       cols:[
         {k:'rad',l:'Radicado / Comisión',d:'Sin debates aprobados; radicado o en comisión de primera vuelta.'},
         {k:'v1',l:'Primera vuelta',d:'1 a 4 debates aprobados en primera vuelta.'},
@@ -1608,7 +1636,7 @@ function pipelineSpec(active){
   }
   if(onlyPL){
     return {
-      mode:'Proyectos de ley · Colombia (4 debates)',
+      mode:'Proyectos de ley | Colombia (4 debates)',
       cols:[
         {k:'rad',l:'Radicado / Comisión',d:'Sin debates aprobados; radicado, con ponentes o ponencia.'},
         {k:'orig',l:'Cámara de origen',d:'Primer debate aprobado; pendiente segundo debate en la cámara de origen.'},
@@ -1632,7 +1660,7 @@ function pipelineSpec(active){
   }
   if(onlyCOleg){
     return {
-      mode:'Trámite legislativo · Colombia',
+      mode:'Trámite legislativo | Colombia',
       cols:[
         {k:'rad',l:'Radicado / Comisión',d:'0 debates aprobados; radicado, ponentes o ponencia en curso.'},
         {k:'orig',l:'Cámara de origen / 1.ª vuelta',d:'Proyectos de ley con 1 debate aprobado y actos legislativos en primera vuelta.'},
@@ -1657,7 +1685,7 @@ function pipelineSpec(active){
   }
   if(onlyCR){
     return {
-      mode:'Trámite legislativo · Costa Rica (2 debates)',
+      mode:'Trámite legislativo | Costa Rica (2 debates)',
       cols:[
         {k:'pres',l:'Presentado',d:'Expediente presentado en la Asamblea Legislativa.'},
         {k:'com',l:'En comisión',d:'En consulta o dictaminado en comisión; el dictamen no equivale a un debate.'},
@@ -1679,7 +1707,7 @@ function pipelineSpec(active){
   }
   if(onlyRD){
     return {
-      mode:'Trámite legislativo · República Dominicana (4 discusiones)',
+      mode:'Trámite legislativo | República Dominicana (4 discusiones)',
       cols:[
         {k:'dep',l:'Depositado / Comisión',d:'Depositado o en comisión; el informe no equivale a una discusión.'},
         {k:'orig',l:'Cámara de origen',d:'1.ª o 2.ª discusión en la cámara de origen.'},
@@ -1737,11 +1765,11 @@ function renderPipeline(list){
   const kcard=x=>{
     const m=progressModel(x), flags=(m.badges||[]).filter(b=>b.cls==='warn').slice(0,2), a=x.change==='avanzo'?advText(x):'';
     return `<button type="button" class="kc" data-id="${x.id}" style="--rc:var(--r-${x.risk});--i:${i++}">
-      <span class="m"><b>${x.country}</b>·${POWER[x.power]}${x.change?nv(x):''}</span>
+      <span class="m"><b>${x.country}</b> | ${POWER[x.power]}${x.change?nv(x):''}</span>
       <span class="t">${esc(x.title)}</span>
       ${trkMini(x)}
       ${flags.map(f=>`<span class="flag">${esc(f.t)}</span>`).join('')}
-      <span class="m"><span class="gem r-${x.risk}"></span>Riesgo ${RISK[x.risk].l.toLowerCase()}·${EFFECT[x.effect].ic} ${EFFECT[x.effect].l}</span>
+      <span class="m"><span class="gem r-${x.risk}"></span>Riesgo ${RISK[x.risk].l.toLowerCase()} | ${EFFECT[x.effect].ic} ${EFFECT[x.effect].l}</span>
       ${a?`<span class="adv">↑ ${esc(shortT(a,72))}</span>`:''}
     </button>`;
   };
@@ -1781,13 +1809,13 @@ function renderMatrix(list){
   });
   h+=`<div></div>`+cols.map(c=>`<div class="xlab"><b>${c.l}</b>${c.s?`<span>${c.s}</span>`:''}</div>`).join('');
   h+=`<div></div><div class="axis x">Probabilidad de aprobación →</div></div>`;
-  h+=`<div class="lgd">${EFFECT_ORDER.map(k=>`<span><span class="gem e-${k}"></span>${EFFECT[k].l}</span>`).join('')}<span>· Fondo de celda = prioridad de atención</span></div>`;
+  h+=`<div class="lgd">${EFFECT_ORDER.map(k=>`<span><span class="gem e-${k}"></span>${EFFECT[k].l}</span>`).join('')}<span>| Fondo de celda = prioridad de atención</span></div>`;
   let side;
   if(S.cell){
     const [r,ck]=S.cell.split('|'), c=MCOLS.find(z=>z.k===ck), items=sorted(cm[S.cell]||[]), a=cellAtt(r,c);
     side=`<aside class="side" aria-live="polite"><div class="side-h"><p>Riesgo ${RISK[r].l.toLowerCase()} × ${c.k==='vig'?'vigente':c.k==='se'?'sin estimar':'probabilidad '+c.l.toLowerCase()}</p>
-      <h3><span class="gem ${a}"></span>${esc(ATTK[a].l)}</h3><small>${items.length} ${plural(items.length,'medida','medidas')} · ${esc(ATTK[a].a)}</small></div>
-      <ul class="side-l">${items.map(x=>`<li><button type="button" class="row" data-id="${x.id}">${rdia(x)}<span><b>${esc(x.title)}</b><small>${esc(x.number)}</small><small>${EFFECT[x.effect].ic} ${EFFECT[x.effect].l} · ${esc(STAGEK[stageBucket(x)].l)}</small></span><span class="cc">${x.country}</span></button></li>`).join('')}</ul></aside>`;
+      <h3><span class="gem ${a}"></span>${esc(ATTK[a].l)}</h3><small>${items.length} ${plural(items.length,'medida','medidas')} | ${esc(ATTK[a].a)}</small></div>
+      <ul class="side-l">${items.map(x=>`<li><button type="button" class="row" data-id="${x.id}">${rdia(x)}<span><b>${esc(x.title)}</b><small>${esc(x.number)}</small><small>${EFFECT[x.effect].ic} ${EFFECT[x.effect].l} | ${esc(STAGEK[stageBucket(x)].l)}</small></span><span class="cc">${x.country}</span></button></li>`).join('')}</ul></aside>`;
   } else side=`<aside class="side"><div class="side-h"><h3>Sin medidas en esta vista</h3></div></aside>`;
   const note=arch.length?`<p>${arch.length} ${plural(arch.length,'medida archivada queda','medidas archivadas quedan')} fuera de la matriz: ${arch.map(x=>`<button type="button" class="linkbtn" data-id="${x.id}">${esc(shortT(x.title,50))}</button>`).join(', ')}.</p>`:`<p>Cada celda agrupa las medidas con el mismo riesgo y probabilidad. Los diamantes muestran el efecto para la compañía.</p>`;
   return `<div class="mx-head"><h2>Riesgo × probabilidad</h2>${note}</div><div class="mx-wrap"><div style="min-width:0">${h}</div>${side}</div>`;
@@ -1801,7 +1829,7 @@ function allEvents(list){
 function evItem(e,i){
   const d=pd(e.d), isNew=d>=new Date(corte.getTime()-40*DAY);
   return `<li class="ev ${e.kind==='avance'?'avance':''} ${isNew&&e.x.change?'new':''}" style="--i:${i}"><time>${d.getDate()}<small>${MSHORT[d.getMonth()]}</small></time><span class="dot"></span>
-    <div class="bd"><button type="button" data-id="${e.x.id}">${esc(shortT(e.x.title,95))}</button><p>${esc(e.t)}</p><div class="m"><span>${e.x.country}</span>·<span>${esc(e.x.number.split(' (')[0])}</span>${e.kind==='avance'?'· <span>Hito</span>':''}</div></div></li>`;
+    <div class="bd"><button type="button" data-id="${e.x.id}">${esc(shortT(e.x.title,95))}</button><p>${esc(e.t)}</p><div class="m"><span>${e.x.country}</span>|<span>${esc(e.x.number.split(' (')[0])}</span>${e.kind==='avance'?'| <span>Hito</span>':''}</div></div></li>`;
 }
 function hitosBlock(ids,title,limit){
   let ms=D.milestones.filter(m=>!ids||ids.has(m.ref)).map(m=>({...m,dd:Math.round((pd(m.d)-today)/DAY)})).sort((a,b)=>a.d<b.d?-1:1);
@@ -1813,7 +1841,7 @@ function hitosBlock(ids,title,limit){
     const big=m.dd<0?'✓':m.dd===0?'Hoy':m.dd;
     const lab=m.dd<0?'vencido':m.dd===0?'':plural(m.dd,'día','días');
     const refItem=byId[m.ref];
-    return `<button type="button" class="hito" data-id="${m.ref}"><span class="cd ${cls}"><b>${big}</b><span>${lab}</span></span><span><span class="m">${m.country} · ${esc(fmtD(m.d))}</span>${refItem?`<span class="ht-title">${esc(shortT(refItem.title,80))}</span>`:''}<p>${esc(m.t)}</p></span></button>`}).join('')}</div>`;
+    return `<button type="button" class="hito" data-id="${m.ref}"><span class="cd ${cls}"><b>${big}</b><span>${lab}</span></span><span><span class="m">${m.country} | ${esc(fmtD(m.d))}</span>${refItem?`<span class="ht-title">${esc(shortT(refItem.title,80))}</span>`:''}<p>${esc(m.t)}</p></span></button>`}).join('')}</div>`;
 }
 function renderTimeline(list){
   const ev=allEvents(list), ids=new Set(list.map(x=>x.id));
@@ -1853,7 +1881,7 @@ function renderPanorama(){
   const pri=I.filter(x=>x.att==='a3'), op=I.filter(x=>x.effect==='oportunidad'), hi=I.filter(x=>x.risk==='alto');
   const kpi=(n,l,s,kc,act)=>`<button type="button" class="kpi" ${act} style="--kc:${kc}"><span>${l}</span><b data-count="${n}">0</b><small>${s}</small></button>`;
   const kpis=`<div class="kpis">
-    ${kpi(I.length,'Medidas en seguimiento',`${CODES.map(c=>`${I.filter(x=>x.country===c).length} ${c}`).join(' · ')}`,'var(--line-2)','data-go="todas"')}
+    ${kpi(I.length,'Medidas en seguimiento',`${CODES.map(c=>`${I.filter(x=>x.country===c).length} ${c}`).join(' | ')}`,'var(--line-2)','data-go="todas"')}
     ${kpi(I.filter(x=>x.change).length,'Con novedades','Movimientos en el periodo','var(--accent)','data-go="new"')}
     ${kpi(nw.length,'Nuevas','Radicadas o expedidas en el periodo','var(--edl-tangerine)','data-go="new"')}
     ${kpi(av.length,'Registraron avances','Debates u otras etapas cumplidas','var(--edl-seafoam)','data-go="pipeline"')}
@@ -1874,7 +1902,7 @@ function renderPanorama(){
     {k:'ambiental',l:'Área Ambiental',d:'Recurso hídrico, economía circular, clima y sostenibilidad',c:'#0E9F8B'}
   ];
   const insCard=n=>`<article class="icard" style="--tc:${toneC[n.tone]}">
-      <div class="top"><span class="gem e-${n.tone}"></span>${esc(n.kicker)} · ${EFFECT[n.tone].l}</div>
+      <div class="top"><span class="gem e-${n.tone}"></span>${esc(n.kicker)} | ${EFFECT[n.tone].l}</div>
       <h3>${esc(n.title)}</h3>
       ${n.stat?`<div class="st"><b>${esc(n.stat)}</b><span>${esc(n.statLabel||'')}</span></div>`:''}
       <p>${esc(n.text)}</p>
@@ -1929,12 +1957,12 @@ function renderPanorama(){
   const recent=`<div class="panel recent"><h3>Movimientos recientes</h3><p>Últimos 45 días antes del corte.</p><ol class="tl">${rec.map(evItem).join('')}</ol><button type="button" class="linkbtn" data-go="timeline">Ver cronología completa →</button></div>`;
   const sec=(k,t,p,body)=>`<section class="rv"><div class="sec-h"><div><span class="k">${k}</span><h2>${t}</h2></div>${p?`<p>${p}</p>`:''}</div>${body}</section>`;
   return `<div class="pano">
-    ${sec('01 · Contexto','Panorama por país','',ctys)}
+    ${sec('01 | Contexto','Panorama por país','',ctys)}
     <section class="rv">${kpis}</section>
-    ${sec('02 · Qué cambió','Lo nuevo este mes',`${I.filter(x=>x.change).length} medidas tuvieron movimientos entre la edición anterior y el corte del ${fmtD(M.corte)}.`,news)}
-    ${sec('03 · Lectura estratégica','Claves del mes','Organizadas por área de impacto y conectadas con las prioridades del negocio. Haz clic en cualquier medida para ver su ficha.',ins)}
-    ${sec('04 · Exposición y prioridades','Dónde está el riesgo','',`<div class="two"><div class="panel"><h3>Distribución de riesgo y exposición</h3><p>Peso de cada nivel de riesgo y su cruce con probabilidad de aprobación.</p>${riskPanel}</div><div class="panel"><h3>Riesgos y oportunidades por tema</h3><p>Una medida puede tocar varios temas.</p>${tm}</div></div>`)}
-    ${sec('05 · Calendario','Qué viene','Movimientos recientes y plazos que conviene tener en el radar.',`<div class="two">${recent}${hitosBlock(null,'Próximos hitos y plazos')}</div>`)}
+    ${sec('02 | Qué cambió','Lo nuevo este mes',`${I.filter(x=>x.change).length} medidas tuvieron movimientos entre la edición anterior y el corte del ${fmtD(M.corte)}.`,news)}
+    ${sec('03 | Lectura estratégica','Claves del mes','Organizadas por área de impacto y conectadas con las prioridades del negocio. Haz clic en cualquier medida para ver su ficha.',ins)}
+    ${sec('04 | Exposición y prioridades','Dónde está el riesgo','',`<div class="two"><div class="panel"><h3>Distribución de riesgo y exposición</h3><p>Peso de cada nivel de riesgo y su cruce con probabilidad de aprobación.</p>${riskPanel}</div><div class="panel"><h3>Riesgos y oportunidades por tema</h3><p>Una medida puede tocar varios temas.</p>${tm}</div></div>`)}
+    ${sec('05 | Calendario','Qué viene','Movimientos recientes y plazos que conviene tener en el radar.',`<div class="two">${recent}${hitosBlock(null,'Próximos hitos y plazos')}</div>`)}
   </div>`;
 }
 function armReveal(){
@@ -1973,14 +2001,14 @@ function renderMethod(){
   const ATT_RNG={a3:'Índice ≥ 10',a2:'Índice 6–9 (o riesgo alto en trámite)',a1:'Índice 1–5',a0:'Índice 0'};
   return `<div class="meth-v">
     <div><h2>Cómo leer el tablero</h2><p class="intro">Cada medida del reporte mensual se describe con cuatro variables: nivel de riesgo y probabilidad de aprobación (tomados del reporte), avance del trámite (calculado según el procedimiento de cada jurisdicción) y efecto para la compañía (lectura editorial del análisis). Su combinación define la prioridad de atención.</p></div>
-    <div class="var"><h3>Nivel de riesgo</h3><p>Calificación del reporte sobre la exposición de la compañía si la medida se aprueba o entra en vigencia.</p>${lv(RISK_ORDER.map(k=>`<div class="lvl"><b><span class="rdia r-${k}" style="width:26px;height:26px;font-size:10px">${RISK[k].s}</span>${RISK[k].l}</b><p>${RISK_DESC[k]}</p><p style="margin-top:6px;opacity:.8">${I.filter(x=>x.risk===k).length} medidas · peso ${RISK[k].w}</p></div>`),3)}</div>
+    <div class="var"><h3>Nivel de riesgo</h3><p>Calificación del reporte sobre la exposición de la compañía si la medida se aprueba o entra en vigencia.</p>${lv(RISK_ORDER.map(k=>`<div class="lvl"><b><span class="rdia r-${k}" style="width:26px;height:26px;font-size:10px">${RISK[k].s}</span>${RISK[k].l}</b><p>${RISK_DESC[k]}</p><p style="margin-top:6px;opacity:.8">${I.filter(x=>x.risk===k).length} medidas | peso ${RISK[k].w}</p></div>`),3)}</div>
     <div class="var"><h3>Probabilidad de aprobación</h3><p>Calificación del reporte para medidas en trámite. Las normas ya expedidas cuentan con peso 5 y los borradores sin estimación con peso 3.</p>${lv(PROB_ORDER.map(k=>`<div class="lvl"><b>${pm(k)} ${PROB[k].l}</b><p>${PROB_DESC[k]}</p><p style="margin-top:6px;opacity:.8">Peso ${PROB[k].v}</p></div>`),3)}</div>
     <div class="var"><h3>Expedida vs. Vigente (medidas ejecutivas y territoriales)</h3><p>En la vista Trámite se distinguen las etapas administrativas y se diferencia entre una norma recién expedida con vigencia futura y una norma ya aplicable hoy.</p>${lv(EXEC_STAGES.map(s=>`<div class="lvl"><b>${esc(s.l)}</b><p>${esc(s.d)}</p></div>`),3)}</div>
     <div class="var"><h3>Fase del trámite</h3><p>Los estados del reporte («Radicado», «Primer debate», «Dictaminado en comisión», «Publicado»…) se registran con campos semánticos (procedimiento, debates aprobados, cámara de origen y etapas de cierre) y el indicador se construye según la jurisdicción, sin inferir aprobaciones a partir de textos.</p>${lv(STAGES.map(s=>`<div class="lvl"><b>${esc(s.l)}</b><p>${esc(s.d)}</p></div>`),3)}</div>
     <div class="var"><h3>Efecto para la compañía</h3><p>Clasificación editorial derivada del texto de impacto de cada medida. Conviene validarla con el equipo de cuenta en cada edición.</p>${lv(EFFECT_ORDER.map(k=>`<div class="lvl"><b><span class="eff"><i class="e-${k}">${EFFECT[k].ic}</i></span>${EFFECT[k].l}</b><p>${esc(EFFECT[k].d)}</p></div>`),4)}</div>
-    <div class="formula"><p>Prioridad de atención</p><code>Índice = peso del riesgo (1–3) × peso de la probabilidad (0–5)   → rango 0 a 15</code><p>≥ 10 atención prioritaria · 6–9 seguimiento activo · 1–5 monitoreo · 0 archivada. Toda medida de riesgo alto en trámite queda al menos en seguimiento activo.</p></div>
-    <div class="var"><h3>Bandas de atención</h3>${lv(ATT.map(a=>`<div class="lvl"><b><span class="gem ${a.k}" style="width:14px;height:14px"></span>${esc(a.l)}</b><p>${esc(a.a)}.</p><p style="margin-top:6px;opacity:.8">${ATT_RNG[a.k]} · ${ac[a.k]||0} medidas</p></div>`),4)}</div>
-    <div class="var"><h3>Novedades</h3><p>Las medidas marcadas «Con novedades» en el reporte se distinguen según el tipo de movimiento del periodo.</p>${lv(Object.entries(CHANGE).map(([k,c])=>`<div class="lvl"><b><span class="nv ${k}">${c.l}</span></b><p>${esc(c.d)} · ${I.filter(x=>x.change===k).length} medidas</p></div>`),3)}</div>
+    <div class="formula"><p>Prioridad de atención</p><code>Índice = peso del riesgo (1–3) × peso de la probabilidad (0–5)   → rango 0 a 15</code><p>≥ 10 atención prioritaria | 6–9 seguimiento activo | 1–5 monitoreo | 0 archivada. Toda medida de riesgo alto en trámite queda al menos en seguimiento activo.</p></div>
+    <div class="var"><h3>Bandas de atención</h3>${lv(ATT.map(a=>`<div class="lvl"><b><span class="gem ${a.k}" style="width:14px;height:14px"></span>${esc(a.l)}</b><p>${esc(a.a)}.</p><p style="margin-top:6px;opacity:.8">${ATT_RNG[a.k]} | ${ac[a.k]||0} medidas</p></div>`),4)}</div>
+    <div class="var"><h3>Novedades</h3><p>Las medidas marcadas «Con novedades» en el reporte se distinguen según el tipo de movimiento del periodo.</p>${lv(Object.entries(CHANGE).map(([k,c])=>`<div class="lvl"><b><span class="nv ${k}">${c.l}</span></b><p>${esc(c.d)} | ${I.filter(x=>x.change===k).length} medidas</p></div>`),3)}</div>
     ${D.sourceNotes&&D.sourceNotes.length?`<div class="notes"><h3>Notas sobre el archivo fuente</h3><ul>${D.sourceNotes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`:''}
   </div>`;
 }
@@ -2101,23 +2129,23 @@ function fichaHTML(x,bannerTitle){
   const logos=printLogosHTML();
   return `
     <div class="print-header-banner ${logos?'has-logos':''}" aria-hidden="true">
-      <div class="p-left">${logos}<div><b>${esc(bannerTitle||'FICHA TÉCNICA · SEGUIMIENTO REGULATORIO')}</b><span>${esc(M.client)} · Edición ${esc(M.edition)}</span></div></div>
-      <div class="p-right"><b>Corte:</b> ${esc(fmtD(M.corte))}</div>
+      <div class="p-left">${logos}<div><b>${esc(bannerTitle||'Seguimiento regulatorio')}</b>${logos?'':`<span>${esc(M.client)}</span>`}</div></div>
+      <div class="p-right">${esc(M.edition)} | Corte ${esc(fmtD(M.corte))}</div>
     </div>
-    <div class="d-id"><p class="eyebrow"><span>${esc(x.cname)}</span>·<span>${POWER[x.power]}</span>${x.region?`·<span>${esc(x.region)}</span>`:''}${nv(x)}</p>
-      <h2 id="dName">${esc(x.title)}</h2><p class="d-num">${esc(x.number)}</p><p class="d-auth">${esc(x.author)}</p></div>
+    <div class="d-id"><div class="d-meta-row"><p class="eyebrow"><span>${esc(x.cname)}</span>|<span>${POWER[x.power]}</span>${x.region?`|<span>${esc(x.region)}</span>`:''}${nv(x)}</p>${x.number?`<p class="d-num">${esc(x.number)}</p>`:''}</div>
+      <h2 id="dName">${esc(x.title)}</h2>${x.author?`<p class="d-auth">${esc(x.author)}</p>`:''}</div>
     <div class="d-score"><div class="d-grid">
       <div><small>Riesgo</small><strong>${rdia(x)}${RISK[x.risk].l}</strong></div>
       <div><small>Probabilidad</small><strong>${x.phase===5?'Vigente':x.prob?`${pm(x.prob)} ${PROB[x.prob].l}`:'Sin estimar'}</strong></div>
       <div><small>Impacto</small><strong>${x.impact?x.impact.charAt(0).toUpperCase()+x.impact.slice(1):'—'}</strong></div>
       <div><small>Efecto</small><strong>${eff(x.effect)}</strong></div></div>
-      <div class="d-att"><span class="big ${x.att}">${x.score}</span><div><h3>${esc(a.l)}</h3><p>${esc(a.a)}</p><p class="eq">Índice = riesgo (${RISK[x.risk].w}) × probabilidad (${x.pv}${x.phase===5?', vigente':x.phase===-1?', archivada':!x.prob?', sin estimar':''})</p></div></div></div>
+      <div class="d-att"><span class="big ${x.att}">${x.score}</span><div><h3>${esc(a.l)}</h3><p>${esc(a.d||a.a)}</p></div></div></div>
     ${stepper(x)}
     ${x.novedades?`<div class="d-new"><h3>${x.change?`<span class="nv ${x.change}">${CHANGE[x.change].l}</span>`:''}Novedades</h3><p>${esc(x.novedades)}</p></div>`:''}
     ${x.propone?`<section class="d-sec"><h3>Qué propone</h3>${formatPropone(x.propone)}</section>`:''}
     ${x.impacto?`<section class="d-sec"><h3>Impacto para la compañía</h3>${formatImpacto(x.impacto)}</section>`:''}
     ${x.probabilidad?`<section class="d-sec"><h3>Probabilidad</h3>${paras(x.probabilidad)}</section>`:''}
-    ${evs.length||futureMs.length?`<section class="d-sec"><h3>Hitos</h3><ol class="tl">${futureMs.map(m=>`<li class="ev new"><time>${pd(m.d).getDate()}<small>${MSHORT[pd(m.d).getMonth()]}</small></time><span class="dot"></span><div class="bd"><p>${esc(m.t)}</p><div class="m">Próximo · ${esc(fmtD(m.d))}</div></div></li>`).join('')}${evs.map(e=>`<li class="ev ${e.kind==='avance'?'avance':''}"><time>${pd(e.d).getDate()}<small>${MSHORT[pd(e.d).getMonth()]}</small></time><span class="dot"></span><div class="bd"><p>${esc(e.t)}</p><div class="m">${esc(fmtD(e.d))}</div></div></li>`).join('')}</ol></section>`:''}
+    ${evs.length||futureMs.length?`<section class="d-sec"><h3>Hitos</h3><ol class="tl">${futureMs.map(m=>`<li class="ev new"><time>${pd(m.d).getDate()}<small>${MSHORT[pd(m.d).getMonth()]}</small></time><span class="dot"></span><div class="bd"><p>${esc(m.t)}</p><div class="m">Próximo | ${esc(fmtD(m.d))}</div></div></li>`).join('')}${evs.map(e=>`<li class="ev ${e.kind==='avance'?'avance':''}"><time>${pd(e.d).getDate()}<small>${MSHORT[pd(e.d).getMonth()]}</small></time><span class="dot"></span><div class="bd"><p>${esc(e.t)}</p><div class="m">${esc(fmtD(e.d))}</div></div></li>`).join('')}</ol></section>`:''}
     ${x.historicalNotes&&x.historicalNotes.length?`<section class="d-sec d-sec-hist"><details class="hist-det"><summary><span>Historial de ediciones anteriores (${x.historicalNotes.length})</span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="hist-body">${x.historicalNotes.map(hn=>`<div class="hist-item"><span class="hist-ed">${esc(hn.edition)}</span><p>${esc(hn.text)}</p></div>`).join('')}</div></details></section>`:''}
     <section class="d-sec d-sec-themes"><h3>Temas</h3><div class="d-tags">${x.themes.map(t=>`<button type="button" class="tch" data-gotheme="${t}">${THEMES[t]}</button>`).join('')}</div></section>`;
 }
@@ -2147,7 +2175,7 @@ function copyText(text,ok){
   try{navigator.clipboard.writeText(text).then(()=>toast(ok),fb)}catch(e){fb()}
 }
 function fichaText(x){
-  return [x.title,x.number,`${x.cname} · ${POWER[x.power]} · ${x.status}`,x.author,
+  return [x.title,x.number,`${x.cname} | ${POWER[x.power]} | ${x.status}`,x.author,
     `Riesgo: ${RISK[x.risk].l} | Probabilidad: ${x.prob?PROB[x.prob].l:'—'} | Efecto: ${EFFECT[x.effect].l} | Atención: ${ATTK[x.att].l} (${x.score})`,'',
     x.novedades?'Novedades\n  '+x.novedades:'', x.propone?'\nQué propone\n  '+x.propone.replace(/\n/g,'\n  '):'', x.impacto?'\nImpacto\n  '+x.impacto.replace(/\n/g,'\n  '):'', x.probabilidad?'\nProbabilidad\n  '+x.probabilidad:''].filter(s=>s!=='').join('\n');
 }
@@ -2228,10 +2256,10 @@ document.addEventListener('click',e=>{
     const coverLogos=printLogosHTML();
     const cover=`<section class="report-cover" id="pdf-cover">
       <div class="print-header-banner ${coverLogos?'has-logos':''}" aria-hidden="true">
-        <div class="p-left">${coverLogos}<div><b>REPORTE ${esc(M.edition.toUpperCase())}</b><span>${esc(M.client)} · Seguimiento regulatorio</span></div></div>
-        <div class="p-right"><b>Corte:</b> ${esc(fmtD(M.corte))}</div>
+        <div class="p-left">${coverLogos}<div><b>Seguimiento regulatorio</b>${coverLogos?'':`<span>${esc(M.client)}</span>`}</div></div>
+        <div class="p-right">${esc(M.edition)} | Corte ${esc(fmtD(M.corte))}</div>
       </div>
-      <h1>Novedades regulatorias · ${esc(M.edition)}</h1>
+      <h1>Novedades regulatorias | ${esc(M.edition)}</h1>
       <p class="rc-sub">${novs.length} ${plural(novs.length,'medida con movimiento','medidas con movimientos')} en el periodo para ${esc(M.client)}, ordenadas por prioridad de atención (riesgo × probabilidad).</p>
       <div class="report-kpis">
         <div class="report-kpi"><b>${novs.length}</b><span>Total novedades</span></div>
@@ -2239,19 +2267,19 @@ document.addEventListener('click',e=>{
         <div class="report-kpi"><b>${avN}</b><span>Registraron avances</span></div>
         <div class="report-kpi"><b>${upN}</b><span>Actualizadas</span></div>
       </div>
-      ${CODES.map(c=>`<div class="report-ctx"><h3>Panorama · ${esc(CTRY[c].name)}</h3><p>${esc(CTRY[c].summary)}</p></div>`).join('')}
+      ${CODES.map(c=>`<div class="report-ctx"><h3>Panorama | ${esc(CTRY[c].name)}</h3><p>${esc(CTRY[c].summary)}</p></div>`).join('')}
       <table class="report-idx"><thead><tr><th>#</th><th>Medida</th><th>Novedad</th><th>Riesgo</th><th>Prioridad</th></tr></thead>
       <tbody>${idxRows}</tbody></table>
     </section>`;
     const sectionsHtml=PWR_SECS.map(s=>{
       const divider=`<section class="report-divider">
-        <p class="rd-k">Sección · Reporte ${esc(M.edition)}</p>
+        <p class="rd-k">Sección | Reporte ${esc(M.edition)}</p>
         <h2>${esc(s.t)}</h2>
         <p class="rd-desc">${esc(s.d)}</p>
         <span class="rd-cnt">${s.items.length} ${plural(s.items.length,'medida con novedades','medidas con novedades')}</span>
-        <ol>${s.items.map(x=>`<li><a class="idx-link" href="#pdf-${esc(x.id)}"><b>${esc(x.title)}</b></a> · ${esc(ATTK[x.att].l)}</li>`).join('')}</ol>
+        <ol>${s.items.map(x=>`<li><a class="idx-link" href="#pdf-${esc(x.id)}"><b>${esc(x.title)}</b></a> | ${esc(ATTK[x.att].l)}</li>`).join('')}</ol>
       </section>`;
-      const fichas=s.items.map(x=>`<article id="pdf-${esc(x.id)}" class="report-ficha">${fichaHTML(x,`REPORTE ${M.edition.toUpperCase()}`)}</article>`).join('');
+      const fichas=s.items.map(x=>`<article id="pdf-${esc(x.id)}" class="report-ficha">${fichaHTML(x,`Seguimiento regulatorio`)}</article>`).join('');
       return divider+fichas;
     }).join('');
     $('#printReport').innerHTML=cover+sectionsHtml;
@@ -2370,7 +2398,7 @@ async function cargar(){
     d.insights=d.insights||[]; d.milestones=d.milestones||[]; d.sourceNotes=d.sourceNotes||[];
     window.REG=d;
     const u=d.user||{};
-    $('#sessUser').textContent=(u.nombre||u.usuario||tok.user||'')+(ROL[u.rol]?' · '+ROL[u.rol]:'');
+    $('#sessUser').textContent=(u.nombre||u.usuario||tok.user||'')+(ROL[u.rol]?' | '+ROL[u.rol]:'');
     $('#sess').hidden=false;
     $('#loading').hidden=true;
     window.iniciarApp();
